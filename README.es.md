@@ -14,6 +14,33 @@ semana-inema es un kit gratuito para quienes cuidan una comunidad (grupo de Tele
 
 Guía completa (el método + paso a paso): **https://inematds.github.io/semana-inema/guia/es/**
 
+## Cuánto cuesta
+
+La guía y el kit son gratuitos, y el programa corre en tu computadora sin cobrar por uso. La IA es opcional: si quieres ayuda para elegir lo único de la semana, usa tu suscripción de Claude Code o de Codex (revisa el precio en el sitio oficial). A mano, no gastas nada.
+
+- **🧠 IA:** Opcional: lee el borrador de la semana, elige lo único que debes hacer y escribe la edición. Gasta el límite de tu plan.
+- **⚙️ Programa, sin IA:** Reúne las novedades de la semana, arma el borrador y genera el mensaje de Telegram, el correo electrónico y la página. Usa solo Python y no gasta IA.
+
+## Qué incluye el kit
+
+Este kit te ayuda a convertir las novedades de la semana en una edición breve, que le muestra a tu comunidad lo único que debe hacer y lo que puede esperar. Para eso, recibes lo siguiente:
+
+**Las piezas principales**
+
+- **[Borrador de la semana](semana.py)**: reúne lo que salió en tus fuentes en los últimos 7 días, con fecha y enlace cuando los haya, además de las victorias y de quienes ayudaron.
+- **[Generador de los tres formatos](semana.py)**: arma la edición de siete partes como mensaje de Telegram, correo electrónico y página, y divide el mensaje si queda largo.
+- **[Pedido listo para la IA (en portugués)](prompts/escolher-a-unica-coisa.md)**: guía a Claude Code o a Codex para elegir lo único de la semana y decir qué puede quedar para después.
+- **[Ficha de la edición (en portugués)](edicao.md)**: guarda la elección de la semana: la tarea única, el camino para cada caso y lo que puedes ignorar. Viene llena como ejemplo.
+- **[Ficha de victorias (en portugués)](vitorias.md)**: reúne lo que los miembros lograron hacer funcionar, una línea por persona, para incluirlo en la edición.
+- **[Ficha de quién ayudó](ajudantes.md)**: registra quién respondió dudas en el grupo; el número que anotas define el orden del ranking.
+
+**Lo que viene incluido**
+
+- **[Plantilla de configuración](config.modelo.json)**: trae los campos que debes cambiar por el nombre, el enlace, el texto de ayuda y las fuentes de novedades de tu comunidad.
+- **[Ejemplo de una semana real](exemplos/2026-11-08)**: muestra una edición de INEMA de principio a fin: lista de publicados, borrador, tres formatos e imágenes de la pantalla.
+- **[Configuración del ejemplo](config.exemplo.json)**: permite generar la edición de ejemplo en tu computadora antes de poner los datos de tu comunidad.
+- **[Pruebas automáticas](tests/test_semana.py)**: verifican que el programa respete las fechas de la semana, el límite de Telegram y las siete partes de la edición.
+
 ## El proceso, de principio a fin
 
 Quién lo hace: 🧠 el moderador (tú) · ⚙️ el script · 🤖 un agente (Claude Code o Codex), opcional.

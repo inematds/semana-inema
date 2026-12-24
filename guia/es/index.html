@@ -101,7 +101,7 @@
   .phase .d span{color:var(--mut);font-size:.92rem}
   footer{padding:46px 0;text-align:center;color:var(--mut);font-size:.9rem}
   .pill{display:inline-block;border:1px solid var(--line);border-radius:999px;padding:.3em .8em;font-size:.78rem;color:var(--mut);margin:0 4px}
-</style>
+/* lista do kit (D41) */.duas{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:24px}@media(max-width:820px){.duas{grid-template-columns:1fr}}.bloco{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:24px;min-width:0}.lista{list-style:none;margin:0;padding:0}.lista li{padding:12px 0;border-top:1px solid var(--line)}.lista li:first-child{border-top:none}.lista strong{font-weight:600;display:block}.lista span{color:var(--mut);font-size:.97rem}</style>
 </head>
 <body>
 
@@ -141,7 +141,7 @@
 </header>
 
 <section id="resumo" class="resumo"><div class="wrap">
-  <span class="chip">En resumen</span>
+  <span class="kicker chip">Para qué sirve este kit</span>
   <p>semana-inema es un kit gratuito para quienes cuidan una comunidad (grupo de Telegram, WhatsApp, curso, lista de correo). Cada semana lee las novedades de tus fuentes y crea una edición breve con siete partes: lo único que debes hacer, el camino para cada caso, las victorias de los miembros, lo que llegó, lo que puedes ignorar, dónde pedir ayuda y quién más ayudó. Sale en tres formatos: mensaje de Telegram, correo electrónico y página. Solo necesitas Python en tu computadora; nada se publica automáticamente.</p>
 </div></section>
 
@@ -192,6 +192,54 @@
     <div class="card"><h3>Archivos que mantienes</h3><p><code>vitorias.md</code> (nombre — qué hizo — enlace), <code>ajudantes.md</code> (nombre — número de respuestas) y <code>edicao.md</code> (lo único, la tabla de casos y lo que puedes ignorar). Son textos simples que cualquier editor puede abrir.</p></div>
     <div class="card"><h3>Telegram sin exceder el límite</h3><p>Un mensaje de Telegram acepta hasta 4.096 caracteres. El kit cuenta igual que Telegram (un emoji vale 2) y, si se pasa, lo divide en <code>telegram.md</code>, <code>telegram-2.md</code>… cortando al comienzo de una sección.</p></div>
   </div>
+</div></section>
+
+<section id="custos"><style>#custos .cu-g{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px;margin-top:24px}#custos .cu-c{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px;min-width:0}#custos .cu-c h3{margin:0 0 8px;font-size:1.05rem}#custos .cu-c p{margin:0;color:var(--mut)}#custos .cu-t{margin-top:24px;border:1px solid var(--line);border-radius:14px;overflow:hidden}#custos table{width:100%;min-width:0;border-collapse:collapse;margin:0}#custos th,#custos td{text-align:left;vertical-align:top;padding:12px 14px;border:0;border-bottom:1px solid var(--line);overflow-wrap:anywhere}#custos tr:last-child td{border-bottom:0}#custos td:nth-child(n+3){color:var(--mut)}#custos .cu-n{margin-top:16px;color:var(--mut)}@media(max-width:640px){#custos tr:first-child{display:none}#custos tr{display:block;padding:12px 14px;border-bottom:1px solid var(--line)}#custos tr:last-child{border-bottom:0}#custos td{display:block;padding:2px 0;border:0}#custos td:first-child{font-weight:700}#custos td:nth-child(n+3)::before{content:attr(data-l) ': ';font-weight:600}}#custos code{display:inline-block;max-width:100%;overflow-wrap:anywhere}</style><div class="wrap">
+<span class="kicker chip">Cuánto cuesta</span>
+<h2>Qué es gratis y qué gasta IA</h2>
+<p class="sub">La guía y el kit son gratuitos, y el programa corre en tu computadora sin cobrar por uso. La IA es opcional: si quieres ayuda para elegir lo único de la semana, usa tu suscripción de Claude Code o de Codex (revisa el precio en el sitio oficial). A mano, no gastas nada.</p>
+<div class="cu-g">
+<div class="cu-c"><h3>🧠 IA</h3><p>Opcional: lee el borrador de la semana, elige lo único que debes hacer y escribe la edición. Gasta el límite de tu plan.</p></div>
+<div class="cu-c"><h3>⚙️ Programa, sin IA</h3><p>Reúne las novedades de la semana, arma el borrador y genera el mensaje de Telegram, el correo electrónico y la página. Usa solo Python y no gasta IA.</p></div>
+</div>
+<div class="cu-t"><table>
+<tr><th>Etapa</th><th>Quién lo hace</th><th>Qué gasta</th><th>Dónde se cambia el modelo</th></tr>
+<tr><td data-l="Etapa">Configurar la comunidad y anotar publicaciones, victorias y quién ayudó</td><td data-l="Quién lo hace">🙋 tú</td><td data-l="Qué gasta">nada</td><td data-l="Dónde se cambia el modelo">no usa modelo</td></tr>
+<tr><td data-l="Etapa">Reunir lo que llegó en la semana y armar el borrador</td><td data-l="Quién lo hace">⚙️ programa</td><td data-l="Qué gasta">nada</td><td data-l="Dónde se cambia el modelo">no usa modelo</td></tr>
+<tr><td data-l="Etapa">Elegir lo único de la semana con el prompt listo (opcional, puedes hacerlo a mano)</td><td data-l="Quién lo hace">🧠 IA de tu suscripción</td><td data-l="Qué gasta">límite de tu plan</td><td data-l="Dónde se cambia el modelo">el modelo de la sesión abierta</td></tr>
+<tr><td data-l="Etapa">Leer y ajustar la elección de la semana</td><td data-l="Quién lo hace">🙋 tú</td><td data-l="Qué gasta">nada</td><td data-l="Dónde se cambia el modelo">no usa modelo</td></tr>
+<tr><td data-l="Etapa">Generar el mensaje de Telegram, el correo electrónico y la página</td><td data-l="Quién lo hace">⚙️ programa</td><td data-l="Qué gasta">nada</td><td data-l="Dónde se cambia el modelo">no usa modelo</td></tr>
+<tr><td data-l="Etapa">Revisar y publicar en el grupo, en el correo electrónico o en el sitio (el kit no envía nada)</td><td data-l="Quién lo hace">🙋 tú</td><td data-l="Qué gasta">nada en el kit</td><td data-l="Dónde se cambia el modelo">no usa modelo</td></tr>
+</table></div>
+<p class="cu-n">El kit no guarda claves ni elige modelo; si ya pagas un servicio de correo electrónico o de sitio web para publicar, ese costo va aparte.</p>
+</div></section>
+
+<section id="kit"><div class="wrap">
+<span class="kicker chip">Qué incluye el kit</span>
+<h2>Todo lo que recibes, en una lista</h2>
+<p class="sub">Este kit te ayuda a convertir las novedades de la semana en una edición breve, que le muestra a tu comunidad lo único que debe hacer y lo que puede esperar. Para eso, recibes todo lo que está en la lista de abajo. Es gratuito y queda en una sola carpeta, en tu computadora; necesitas Python, y quien revisa y publica eres tú.</p>
+<div class="duas">
+<div class="bloco">
+<h3>Las piezas principales</h3>
+<ul class="lista sim">
+<li><div><strong>Borrador de la semana</strong><span>reúne lo que salió en tus fuentes en los últimos 7 días, con fecha y enlace cuando los haya, además de las victorias y de quienes ayudaron.</span></div></li>
+<li><div><strong>Generador de los tres formatos</strong><span>arma la edición de siete partes como mensaje de Telegram, correo electrónico y página, y divide el mensaje si queda largo.</span></div></li>
+<li><div><strong>Pedido listo para la IA (en portugués)</strong><span>guía a Claude Code o a Codex para elegir lo único de la semana y decir qué puede quedar para después.</span></div></li>
+<li><div><strong>Ficha de la edición (en portugués)</strong><span>guarda la elección de la semana: la tarea única, el camino para cada caso y lo que puedes ignorar. Viene llena como ejemplo.</span></div></li>
+<li><div><strong>Ficha de victorias (en portugués)</strong><span>reúne lo que los miembros lograron hacer funcionar, una línea por persona, para incluirlo en la edición.</span></div></li>
+<li><div><strong>Ficha de quién ayudó</strong><span>registra quién respondió dudas en el grupo; el número que anotas define el orden del ranking.</span></div></li>
+</ul>
+</div>
+<div class="bloco">
+<h3>Lo que viene incluido</h3>
+<ul class="lista sim">
+<li><div><strong>Plantilla de configuración</strong><span>trae los campos que debes cambiar por el nombre, el enlace, el texto de ayuda y las fuentes de novedades de tu comunidad.</span></div></li>
+<li><div><strong>Ejemplo de una semana real</strong><span>muestra una edición de INEMA de principio a fin: lista de publicados, borrador, tres formatos e imágenes de la pantalla.</span></div></li>
+<li><div><strong>Configuración del ejemplo</strong><span>permite generar la edición de ejemplo en tu computadora antes de poner los datos de tu comunidad.</span></div></li>
+<li><div><strong>Pruebas automáticas</strong><span>verifican que el programa respete las fechas de la semana, el límite de Telegram y las siete partes de la edición.</span></div></li>
+</ul>
+</div>
+</div>
 </div></section>
 
 <section id="pre"><div class="wrap">

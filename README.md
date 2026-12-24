@@ -14,6 +14,33 @@ O semana-inema é um kit gratuito para quem cuida de uma comunidade (grupo de Te
 
 Guia completo (o método + passo a passo): **https://inematds.github.io/semana-inema/guia/**
 
+## Quanto custa
+
+O guia e o kit são gratuitos, e o programa roda no seu computador sem cobrar por uso. A IA é opcional: se quiser ajuda para escolher a única coisa da semana, use a sua assinatura do Claude Code ou do Codex (confira o preço no site oficial). À mão, não gasta nada.
+
+- **🧠 IA:** Opcional: lê o rascunho da semana, escolhe a única coisa a fazer e escreve a edição. Gasta o limite do seu plano.
+- **⚙️ Programa, sem IA:** Junta as novidades da semana, monta o rascunho e gera a mensagem de Telegram, o e-mail e a página. Usa só Python e não gasta IA.
+
+## O que vem no kit
+
+Este kit serve para transformar as novidades da semana em uma edição curta, que mostra à sua comunidade a única coisa a fazer e o que pode esperar. Para isso, você recebe:
+
+**As peças principais**
+
+- **[Rascunho da semana](semana.py)**: junta o que saiu nas suas fontes nos últimos 7 dias, com data e link quando houver, mais as vitórias e os ajudantes.
+- **[Gerador dos três formatos](semana.py)**: monta a edição de sete partes como mensagem de Telegram, e-mail e página, e divide a mensagem se ficar longa.
+- **[Pedido pronto para a IA](prompts/escolher-a-unica-coisa.md)**: orienta o Claude Code ou o Codex a escolher a única coisa da semana e a dizer o que pode ficar para depois.
+- **[Ficha da edição](edicao.md)**: guarda a escolha da semana: a tarefa única, o caminho para cada caso e o que pode ignorar. Vem preenchida como exemplo.
+- **[Ficha de vitórias](vitorias.md)**: reúne o que os membros fizeram funcionar, uma linha por pessoa, para entrar na edição.
+- **[Ficha de quem ajudou](ajudantes.md)**: registra quem respondeu dúvidas no grupo; o número que você anota define a ordem do ranking.
+
+**O que vem junto**
+
+- **[Modelo de configuração](config.modelo.json)**: traz os campos para trocar pelo nome, link, texto de ajuda e fontes de novidades da sua comunidade.
+- **[Exemplo de uma semana real](exemplos/2026-11-08)**: mostra uma edição do INEMA do começo ao fim: lista de publicados, rascunho, três formatos e imagens da tela.
+- **[Configuração do exemplo](config.exemplo.json)**: permite gerar a edição de exemplo no seu computador antes de colocar os dados da sua comunidade.
+- **[Testes automáticos](tests/test_semana.py)**: confere se o programa respeita as datas da semana, o limite do Telegram e as sete partes da edição.
+
 ## O processo, do início ao fim
 
 Quem faz: 🧠 o moderador (você) · ⚙️ o script · 🤖 um agente (Claude Code ou Codex), opcional.

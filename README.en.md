@@ -14,6 +14,33 @@ semana-inema is a free kit for anyone who runs a community (Telegram group, What
 
 Complete guide (the method + step-by-step instructions): **https://inematds.github.io/semana-inema/guia/en/**
 
+## How much it costs
+
+The guide and the kit are free, and the program runs on your computer with no usage fees. AI is optional: if you want help choosing the one thing for the week, use your Claude Code or Codex subscription (check the price on the official site). By hand, it costs nothing.
+
+- **🧠 AI:** Optional: reads the week's draft, chooses the one thing to do, and writes the edition. Uses your plan's limit.
+- **⚙️ Software, no AI:** Gathers what's new this week, puts together the draft, and generates the Telegram message, the email, and the page. Uses only Python and no AI.
+
+## What’s in the kit
+
+This kit helps you turn the week's news into a short edition that shows your community the one thing to do and what can wait. Here’s what you get:
+
+**The main pieces**
+
+- **[Weekly draft](semana.py)**: gathers what came out in your sources over the last 7 days, with date and link when available, plus the wins and the helpers.
+- **[Three-format generator](semana.py)**: builds the seven-section edition as a Telegram message, an email, and a page, and splits the message if it gets too long.
+- **[Ready-made prompt for the AI (in Portuguese)](prompts/escolher-a-unica-coisa.md)**: guides Claude Code or Codex to pick the one thing of the week and to say what can wait until later.
+- **[Edition sheet (in Portuguese)](edicao.md)**: stores the week's choice: the one thing to do, the path for each case, and what you can ignore. It comes filled in as an example.
+- **[Wins sheet (in Portuguese)](vitorias.md)**: collects what members got working, one line per person, to go into the edition.
+- **[Helpers sheet](ajudantes.md)**: records who answered questions in the group; the number you write down sets the ranking order.
+
+**What's included**
+
+- **[Configuration template](config.modelo.json)**: provides the fields to replace with your community's name, link, help text, and news sources.
+- **[Example of a real week](exemplos/2026-11-08)**: shows an INEMA edition from start to finish: list of published items, draft, three formats, and screenshots.
+- **[Example configuration](config.exemplo.json)**: lets you generate the example edition on your computer before adding your community's data.
+- **[Automated tests](tests/test_semana.py)**: check that the program respects the week's dates, the Telegram limit, and the seven sections of the edition.
+
 ## The process, from start to finish
 
 Who does what: 🧠 the moderator (you) · ⚙️ the script · 🤖 an agent (Claude Code or Codex), optional.
